@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "agente-ecommerce-clase-3": {
+      "command": "python",
+      "args": [
+        "/RUTA_ABSOLUTA/clase3_agente_mcp_memoria/mcp_agente.py"
+      ],
+      "env": {
+        "OPENAI_API_KEY": "PEGA_AQUI_TU_CLAVE_O_USA_UN_ENV_SEGURO",
+        "OPENAI_MODEL": "gpt-5.4-nano",
+        "DATA_MCP_URL": "http://127.0.0.1:8000/mcp",
+        "MEMORY_WINDOW_MESSAGES": "8"
+      }
+    }
+  }
+}
